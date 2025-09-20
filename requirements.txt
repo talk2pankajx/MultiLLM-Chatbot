@@ -1,0 +1,29 @@
+fastapi
+uvicorn[standard]
+pydantic
+langchain
+langchain-openai
+langchain-anthropic
+langchain-community
+langchain-google-genai
+langchain-mistralai
+langchain-cohere
+faiss-cpu
+python-multipart   # for file uploads
+python-dotenv      # env file loading
+httpx
+pyyaml
+
+# Native client libraries for proper base URL support
+openai>=1.0.0
+anthropic>=0.7.0
+google-generativeai>=0.3.0
+mistralai>=1.0.0
+cohere>=4.0.0
+
+# File processing dependencies
+PyPDF2>=3.0.0          # PDF processing
+python-docx>=0.8.11    # DOCX processing
+Pillow>=10.0.0         # Image processing
+pytesseract>=0.3.10    # OCR for images
+aiofiles>=23.0.0       # Async file operations

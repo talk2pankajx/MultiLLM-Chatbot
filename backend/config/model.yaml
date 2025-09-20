@@ -1,0 +1,634 @@
+defaults:
+  base_url: ${GATEWAY_BASE_URL}   # e.g., https://api.your-gateway.example
+  api_key: ${UNIFIED_API_KEY}
+
+models:
+  - id: ai21/jamba-large
+    provider: ai21
+    provider_model: jamba-large
+    caps: [text, tools, long_ctx, streaming]
+    status: stable
+
+  - id: ai21/jamba-mini
+    provider: ai21
+    provider_model: jamba-mini
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: aliyun/gte-rerank-v2
+    provider: aliyun
+    provider_model: gte-rerank-v2
+    caps: [embedding]
+    status: stable
+
+  - id: amazon/nova-micro
+    provider: amazon
+    provider_model: nova-micro
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: amazon/nova-lite
+    provider: amazon
+    provider_model: nova-lite
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: amazon/nova-pro
+    provider: amazon
+    provider_model: nova-pro
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: amazon/nova-premier
+    provider: amazon
+    provider_model: nova-premier
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: anthropic/claude-3-5-haiku-latest
+    provider: anthropic
+    provider_model: claude-3-5-haiku-latest
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: anthropic/claude-3-5-sonnet-latest
+    provider: anthropic
+    provider_model: claude-3-5-sonnet-latest
+    caps: [text, vision, tools, streaming, long_ctx]
+    status: stable
+
+  - id: anthropic/claude-3-7-sonnet-latest
+    provider: anthropic
+    provider_model: claude-3-7-sonnet-latest
+    caps: [text, vision, tools, streaming, long_ctx]
+    status: stable
+
+  - id: anthropic/claude-opus-4-1-20250805
+    provider: anthropic
+    provider_model: claude-opus-4-1-20250805
+    caps: [text, vision, tools, streaming, reasoning, long_ctx]
+    status: stable
+
+  - id: anthropic/claude-opus-4-20250514
+    provider: anthropic
+    provider_model: claude-opus-4-20250514
+    caps: [text, vision, tools, streaming, reasoning, long_ctx]
+    status: stable
+
+  - id: anthropic/claude-sonnet-4-20250514
+    provider: anthropic
+    provider_model: claude-sonnet-4-20250514
+    caps: [text, vision, tools, streaming, long_ctx]
+    status: stable
+
+  - id: baidu/ernie-4.5-turbo-128k
+    provider: baidu
+    provider_model: ernie-4.5-turbo-128k
+    caps: [text, tools, long_ctx, streaming]
+    status: stable
+
+  - id: baidu/ernie-4.5-turbo-32k
+    provider: baidu
+    provider_model: ernie-4.5-turbo-32k
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: baidu/ernie-4.5-turbo-vl-32k
+    provider: baidu
+    provider_model: ernie-4.5-turbo-vl-32k
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: baidu/ernie-x1-32k
+    provider: baidu
+    provider_model: ernie-x1-32k
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: baidu/ernie-x1-turbo-32k
+    provider: baidu
+    provider_model: ernie-x1-turbo-32k
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: cohere/command-a
+    provider: cohere
+    provider_model: command-a
+    caps: [text, tools, agents, streaming]
+    status: stable
+
+  - id: cohere/command-a-vision
+    provider: cohere
+    provider_model: command-a-vision
+    caps: [text, vision, tools, agents, streaming]
+    status: stable
+
+  - id: cohere/command-r
+    provider: cohere
+    provider_model: command-r
+    caps: [text, tools, retrieval, streaming]
+    status: stable
+
+  - id: cohere/command-r-plus
+    provider: cohere
+    provider_model: command-r-plus
+    caps: [text, tools, retrieval, streaming]
+    status: stable
+
+  - id: deepseek/deepseek-chat
+    provider: deepseek
+    provider_model: deepseek-chat
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: deepseek/deepseek-r1
+    provider: deepseek
+    provider_model: deepseek-r1
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: deepseek/deepseek-reasoner
+    provider: deepseek
+    provider_model: deepseek-reasoner
+    caps: [text, reasoning, tools, streaming]
+    status: stable
+
+  - id: deepseek/deepseek-v3
+    provider: deepseek
+    provider_model: deepseek-v3
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-1.5-lite-32k
+    provider: doubao
+    provider_model: doubao-1.5-lite-32k
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-1.5-pro-256k
+    provider: doubao
+    provider_model: doubao-1.5-pro-256k
+    caps: [text, tools, long_ctx, streaming]
+    status: stable
+
+  - id: doubao/doubao-1.5-pro-32k
+    provider: doubao
+    provider_model: doubao-1.5-pro-32k
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-1.5-thinking-pro
+    provider: doubao
+    provider_model: doubao-1.5-thinking-pro
+    caps: [text, reasoning, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-1.5-thinking-pro-m
+    provider: doubao
+    provider_model: doubao-1.5-thinking-pro-m
+    caps: [text, reasoning, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-1.5-thinking-vision-pro
+    provider: doubao
+    provider_model: doubao-1.5-thinking-vision-pro
+    caps: [text, vision, reasoning, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-1.5-vision-pro-32k
+    provider: doubao
+    provider_model: doubao-1.5-vision-pro-32k
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-seed-1.6
+    provider: doubao
+    provider_model: doubao-seed-1.6
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-seed-1.6-flash
+    provider: doubao
+    provider_model: doubao-seed-1.6-flash
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-seed-1.6-thinking
+    provider: doubao
+    provider_model: doubao-seed-1.6-thinking
+    caps: [text, reasoning, tools, streaming]
+    status: stable
+
+  - id: doubao/doubao-seedream-3.0-t2i
+    provider: doubao
+    provider_model: doubao-seedream-3.0-t2i
+    caps: [image_gen]
+    status: stable
+
+  - id: doubao/kimi-k2
+    provider: doubao
+    provider_model: kimi-k2
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: google/gemini-1.5-flash
+    provider: google
+    provider_model: gemini-2.5-flash
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: google/gemini-1.5-pro
+    provider: google
+    provider_model: gemini-2.5-pro
+    caps: [text, vision, tools, long_ctx, streaming]
+    status: stable
+
+  - id: google/gemini-2.5-flash
+    provider: google
+    provider_model: gemini-2.5-flash
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: google/gemini-2.5-flash-lite
+    provider: google
+    provider_model: gemini-2.5-flash-lite
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: google/gemini-2.5-pro
+    provider: google
+    provider_model: gemini-2.5-pro
+    caps: [text, vision, tools, long_ctx, streaming]
+    status: stable
+
+  - id: LongCat/LongCat-Flash-Chat
+    provider: LongCat
+    provider_model: LongCat-Flash-Chat
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: mistral/codestral
+    provider: mistral
+    provider_model: codestral-latest
+    caps: [text, code, tools, streaming]
+    status: stable
+
+  - id: mistral/large
+    provider: mistral
+    provider_model: mistral-large
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: mistral/magistral-medium-latest
+    provider: mistral
+    provider_model: magistral-medium-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: mistral/magistral-small-latest
+    provider: mistral
+    provider_model: magistral-small-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: mistral/ministral-3b-latest
+    provider: mistral
+    provider_model: ministral-3b-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: mistral/ministral-8b-latest
+    provider: mistral
+    provider_model: ministral-8b-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: mistral/mistral-large-latest
+    provider: mistral
+    provider_model: mistral-large-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: mistral/mistral-small
+    provider: mistral
+    provider_model: mistral-small
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: mistral/mistral-small-latest
+    provider: mistral
+    provider_model: mistral-small-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: mistral/pixtral
+    provider: mistral
+    provider_model: pixtral-large-latest
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: openai/codex-mini-latest
+    provider: openai
+    provider_model: codex-mini-latest
+    caps: [text, code, tools, streaming]
+    status: stable
+
+  - id: openai/dall-e-2
+    provider: openai
+    provider_model: dall-e-2
+    caps: [image_gen]
+    status: stable
+
+  - id: openai/dall-e-3
+    provider: openai
+    provider_model: dall-e-3
+    caps: [image_gen]
+    status: stable
+
+  - id: openai/gpt-4.1
+    provider: openai
+    provider_model: gpt-4.1
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: openai/gpt-4.1-mini
+    provider: openai
+    provider_model: gpt-4.1-mini
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: openai/gpt-4.1-nano
+    provider: openai
+    provider_model: gpt-4.1-nano
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: openai/gpt-4o
+    provider: openai
+    provider_model: gpt-4o
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: openai/gpt-4o-mini
+    provider: openai
+    provider_model: gpt-4o-mini
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: openai/gpt-4o-mini-search-preview
+    provider: openai
+    provider_model: gpt-4o-mini-search-preview
+    caps: [text, vision, tools, web, streaming]
+    status: preview
+
+  - id: openai/gpt-4o-mini-tts
+    provider: openai
+    provider_model: gpt-4o-mini-tts
+    caps: [text, audio, streaming]
+    status: stable
+
+  - id: openai/gpt-4o-search-preview
+    provider: openai
+    provider_model: gpt-4o-search-preview
+    caps: [text, vision, tools, web, streaming]
+    status: preview
+
+  - id: openai/gpt-4o-transcribe
+    provider: openai
+    provider_model: gpt-4o-transcribe
+    caps: [text, transcription]
+    status: stable
+
+  - id: openai/gpt-5
+    provider: openai
+    provider_model: gpt-5
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: openai/gpt-5-chat
+    provider: openai
+    provider_model: gpt-5-chat
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: openai/gpt-5-mini
+    provider: openai
+    provider_model: gpt-5-mini
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: openai/gpt-5-nano
+    provider: openai
+    provider_model: gpt-5-nano
+    caps: [text, vision, tools, streaming]
+    status: stable
+
+  - id: openai/gpt-audio
+    provider: openai
+    provider_model: gpt-audio
+    caps: [text, audio, streaming]
+    status: stable
+
+  - id: openai/gpt-image-1
+    provider: openai
+    provider_model: gpt-image-1
+    caps: [image_gen]
+    status: stable
+
+  - id: openai/gpt-realtime
+    provider: openai
+    provider_model: gpt-realtime
+    caps: [text, audio, streaming]
+    status: stable
+
+  - id: openai/o1
+    provider: openai
+    provider_model: o1
+    caps: [text, vision, reasoning, tools, streaming]
+    status: stable
+
+  - id: openai/o1-mini
+    provider: openai
+    provider_model: o1-mini
+    caps: [text, vision, reasoning, tools, streaming]
+    status: stable
+
+  - id: openai/o3
+    provider: openai
+    provider_model: o3
+    caps: [text, vision, reasoning, tools, streaming]
+    status: stable
+
+  - id: openai/o3-mini
+    provider: openai
+    provider_model: o3-mini
+    caps: [text, vision, reasoning, tools, streaming]
+    status: stable
+
+  - id: openai/o3-pro
+    provider: openai
+    provider_model: o3-pro
+    caps: [text, vision, reasoning, tools, streaming]
+    status: stable
+
+  - id: openai/o4-mini
+    provider: openai
+    provider_model: o4-mini
+    caps: [text, vision, reasoning, tools, streaming]
+    status: preview
+
+  - id: openai/text-embedding-3-large
+    provider: openai
+    provider_model: text-embedding-3-large
+    caps: [embedding]
+    status: stable
+
+  - id: openai/text-embedding-3-small
+    provider: openai
+    provider_model: text-embedding-3-small
+    caps: [embedding]
+    status: stable
+
+  - id: openai/tts-1
+    provider: openai
+    provider_model: tts-1
+    caps: [audio]
+    status: stable
+
+  - id: openai/tts-1-1106
+    provider: openai
+    provider_model: tts-1-1106
+    caps: [audio]
+    status: stable
+
+  - id: openai/tts-1-hd
+    provider: openai
+    provider_model: tts-1-hd
+    caps: [audio]
+    status: stable
+
+  - id: openai/tts-1-hd-1106
+    provider: openai
+    provider_model: tts-1-hd-1106
+    caps: [audio]
+    status: stable
+
+  - id: openai/whisper-1
+    provider: openai
+    provider_model: whisper-1
+    caps: [transcription]
+    status: stable
+
+  - id: perplexity/sonar
+    provider: perplexity
+    provider_model: sonar
+    caps: [text, tools, web, streaming]
+    status: stable
+
+  - id: perplexity/sonar-deep-research
+    provider: perplexity
+    provider_model: sonar-deep-research
+    caps: [text, tools, web, long_ctx]
+    status: stable
+
+  - id: perplexity/sonar-pro
+    provider: perplexity
+    provider_model: sonar-pro
+    caps: [text, tools, web, streaming]
+    status: stable
+
+  - id: perplexity/sonar-reasoning
+    provider: perplexity
+    provider_model: sonar-reasoning
+    caps: [text, tools, web, reasoning, streaming]
+    status: stable
+
+  - id: perplexity/sonar-reasoning-pro
+    provider: perplexity
+    provider_model: sonar-reasoning-pro
+    caps: [text, tools, web, reasoning, streaming]
+    status: stable
+
+  - id: qwen/qwen-max-latest
+    provider: qwen
+    provider_model: qwen-max-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: qwen/qwen-plus-latest
+    provider: qwen
+    provider_model: qwen-plus-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: qwen/qwen-turbo-latest
+    provider: qwen
+    provider_model: qwen-turbo-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: qwen/qwen3-coder-flash
+    provider: qwen
+    provider_model: qwen3-coder-flash
+    caps: [text, code, tools, streaming]
+    status: stable
+
+  - id: qwen/qwen3-coder-plus
+    provider: qwen
+    provider_model: qwen3-coder-plus
+    caps: [text, code, tools, streaming]
+    status: stable
+
+  - id: qwen/qwq-max
+    provider: qwen
+    provider_model: qwq-max
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: qwen/qwq-plus
+    provider: qwen
+    provider_model: qwq-plus
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: qwen/text-embedding-v4
+    provider: qwen
+    provider_model: text-embedding-v4
+    caps: [embedding]
+    status: stable
+
+  - id: tencent/hunyuan-t1-latest
+    provider: tencent
+    provider_model: hunyuan-t1-latest
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: writer/palmyra-x4
+    provider: writer
+    provider_model: palmyra-x4
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: writer/palmyra-x5
+    provider: writer
+    provider_model: palmyra-x5
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: xai/grok-3-mini
+    provider: xai
+    provider_model: grok-3-mini
+    caps: [text, tools, streaming]
+    status: stable
+
+  - id: xai/grok-4
+    provider: xai
+    provider_model: grok-4
+    caps: [text, tools, web, reasoning, streaming]
+    status: stable
+
+  - id: xai/grok-code-fast
+    provider: xai
+    provider_model: grok-code-fast
+    caps: [text, code, tools, streaming]
+    status: stable
